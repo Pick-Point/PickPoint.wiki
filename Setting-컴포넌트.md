@@ -9,8 +9,10 @@
 ### UI 설계
 state -> checkedIndex : Int = 0
 
-1. Text(text = title)
-2. 전체를 Column 으로 묶은 후 , String 배열의 길이 만큼 아이템을 생성
+1. 전체를 Column 으로 묶음
+   - round = 8 , shadow(elevation = 4.dp, spotColor = Color(0x40000000), ambientColor = Color(0x40000000))
+   - Title 생성 Text(text = title)
+2. String 배열의 길이 만큼 아이템을 생성
    - forEachIndexed 사용.
    - if(index == checkedIndex) 면 체크표시가 나옴.
    - 구분선 추가
